@@ -1,0 +1,13 @@
+<div class="card shadow-2 px-3 pt-1 pb-2 mt-2">
+  @if (compteBancaire){
+    <h1>{{compteBancaire.designation}}</h1>
+    <div>
+      <span>
+        Solde:
+      </span>
+      <span>
+        {{compteBancaire.solde|number}}$
+      </span>
+    </div>
+  }
+</div>
